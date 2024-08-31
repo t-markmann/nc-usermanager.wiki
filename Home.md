@@ -1,0 +1,1 @@
+Run or build like nc-userimporter https://github.com/t-markmann/nc-userimporter/wiki
